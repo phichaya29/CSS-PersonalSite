@@ -1,0 +1,124 @@
+
+.top-container{
+    background-color: azure;
+    position: relative;
+    padding-top: 100px;
+    height: 100%;
+  
+}
+.titleimg{
+    position: absolute;
+    right: 300px;
+    top:0px;
+}
+.title-text > h1{
+    font-family: Playwrite IE, cursive;
+    text-align: center;
+    color: #66bfbf;
+    margin-bottom: 0px;
+    font-size: 5rem;
+}.title-text > p{
+    font-family: Playwrite IE, cursive;
+    text-align: center;
+    color: #66bfbf;
+    margin-top: 0px;
+    font-size: 2rem;
+}
+.middleimg{
+    position: absolute;
+    left: 200px;
+    top:300px;
+}
+#mountain{
+display: flex;
+justify-content: center;
+width:100%;
+margin-top: 100px;
+}
+.middle-container{
+    background-color:white;
+    position: relative;
+    padding-top: 80px;    
+    display: block;
+    justify-content: center;
+    font-family: Mali, cursive;
+    font-weight: 500;
+    color: #66bfbf;
+    font-style: normal;
+    text-align: center;
+    margin-bottom: 150px;
+}
+#proflieimg{
+    border-radius: 50%;
+    margin-bottom: 50px;
+}
+.skill-container{
+    background-color:white;
+    position: relative;
+    font-family: Mali, cursive;
+    font-weight: 500;
+    color: #66bfbf;
+    font-style: normal;
+    text-align: center;
+    margin-bottom: 100px;
+
+}
+.firstskill , .secondskill{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+.footer{
+    background-color: azure;
+    position: relative;
+    height: 250px;
+}
+.contact{
+    margin-top: 50px;
+    display: inline-flex;
+    justify-content: center;
+    width: 100%;
+}
+.CSS , .flash{
+    float: left;
+    margin-right: 20px;
+}
+ .CssTopic , .flashtopic{
+     color: #4cd17f;
+     text-align: left;
+}
+.CssDetail , .flashDetail{
+    color: black;
+    text-align: left;
+    width: 600px;
+}
+
+@media (max-width: 768px) {
+    .mountain{
+        height: 200px;
+    }
+    #proflieimg{
+        height: 150px;
+    }
+    .CSS {
+    height: 200px;
+    float: none;
+    margin-bottom: 30px;
+}
+    .flash {
+    height: 200px;
+    width: 250px;
+    float: none;
+    margin-bottom: 30px;
+  
+}
+.CssTopic , .flashtopic{
+    text-align: center;
+}
+.flashDetail , .CssDetail{
+    text-align: center;
+    width: 300px;
+}
+
+}
